@@ -70,7 +70,7 @@
     "@vscode/vsce": "^4.0.0",
     "concurrently": "^8.0.0",
     "esbuild": "^0.25.0",
-    "rimraf": "^5.0.0",
+    "rimraf": "^6.1.5",
     "typescript": "^5.0.0"
   },
   "resolutions": {
